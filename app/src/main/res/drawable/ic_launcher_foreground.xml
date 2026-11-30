@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Original icon: a black 8-ball with a dashed aim line. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FF111111" android:pathData="M54,30a24,24 0,1 1,-0.01 0z" />
+    <path android:fillColor="#FFF7F4EA" android:pathData="M54,43a11,11 0,1 1,-0.01 0z" />
+    <path android:fillColor="#FF111111" android:pathData="M54,45.5a3.6,3.6 0,1 1,-0.01 0zM54,52.5a4.4,4.4 0,1 1,-0.01 0z" />
+    <path android:fillColor="#FFF7F4EA" android:pathData="M54,47.3a1.8,1.8 0,1 1,-0.01 0zM54,54.6a2.4,2.4 0,1 1,-0.01 0z" />
+    <path android:strokeColor="#FF2EE88A" android:strokeWidth="2.5" android:pathData="M20,88L32,76M36,72L44,64" />
+</vector>
